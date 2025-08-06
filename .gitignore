@@ -1,0 +1,32 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos temporários
+*.tmp
+*.log
+integracao_log.txt
+
+# Bancos de dados locais
+*.db
+*.sqlite
+
+# Arquivos de output processados (opcionais)
+*_processados.csv
+dados_completos.csv
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
