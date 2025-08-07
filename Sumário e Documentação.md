@@ -310,9 +310,6 @@ jupyter notebook Analise_dados.ipynb
 - **Business Intelligence** - Análises SQL avançadas  
 - **Data Science** - Insights e segmentação de clientes  
 - **Software Engineering** - Código e documentação
-
-> *"Transformando dados brutos em insights de negócio através de engenharia de dados de qualidade empresarial"*
-
 ---
 
 ### Estatísticas do Projeto
