@@ -4,7 +4,7 @@
 
 ## Sumário Executivo
 
-Este projeto demonstra a implementação de um **pipeline completo de dados** desde a extração até análises de negócio avançadas, seguindo as melhores práticas de engenharia de dados e padrões corporativos.
+Este projeto demonstra a implementação de um **pipeline completo de dados** desde a extração até análises de negócios.
 
 ### Resultados Alcançados
 
@@ -207,46 +207,54 @@ WITH pedidos_ordenados AS (
 
 ---
 
-## � Diferenciais Técnicos Implementados
+## Diferenciais Técnicos Implementados
 
-### **1. Arquitetura Escalável**
-- 📦 **Código modular** com funções reutilizáveis
-- 🔄 **Pipeline idempotente** (pode ser re-executado)
-- 📊 **Separação clara** entre ETL e Analytics
+### Arquitetura Escalável
 
-### **2. Qualidade de Código**
-- 🧪 **Tratamento robusto** de exceções
-- 📝 **Documentação inline** completa
-- 🔍 **Logging estruturado** profissional
+- **Código modular** com funções reutilizáveis
+- **Pipeline idempotente** (pode ser re-executado)
+- **Separação clara** entre ETL e Analytics
 
-### **3. Business Intelligence Avançado**
-- 🎯 **SQL complexo** com CTEs e Window Functions
-- 📊 **Métricas KPI** automatizadas
-- 🔄 **Análises reproduzíveis** e versionadas
+### Qualidade de Código
 
-### **4. Padrões Corporativos**
-- 📋 **Sistema de auditoria** conforme especificação
-- 🗃️ **Estrutura de dados** normalizada
-- 📈 **Relatórios executivos** prontos para apresentação
+- **Tratamento robusto** de exceções
+- **Documentação inline** completa
+- **Logging estruturado** profissional
+
+### Business Intelligence Avançado
+
+- **SQL complexo** com CTEs e Window Functions
+- **Métricas KPI** automatizadas
+- **Análises reproduzíveis** e versionadas
+
+### Padrões Corporativos
+
+- **Sistema de auditoria** conforme especificação
+- **Estrutura de dados** normalizada
+- **Relatórios executivos** prontos para apresentação
 
 ---
 
-## 🚀 Como Executar a Solução
+## Como Executar a Solução
 
-### **Pré-requisitos:**
+### Pré-requisitos
+
 ```bash
 pip install pandas numpy matplotlib seaborn sqlite3 jupyter
 ```
 
-### **Execução Sequencial:**
+### Execução Sequencial
 
-#### **1️⃣ Pipeline ETL (Obrigatório primeiro)**
+#### Pipeline ETL (Obrigatório primeiro)
+
 ```bash
 jupyter notebook ETL.ipynb
 ```
+
 **Resultado:** Dados processados + Banco SQLite + Log de auditoria
 
-#### **2️⃣ Análises de Negócio** 
+#### Análises de Negócio
+
 ```bash
 jupyter notebook Analise_dados.ipynb  
 ```
